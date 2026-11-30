@@ -50,10 +50,15 @@ yarn-error.log
 /lighthouse-*.json
 /storage/media-library/
 
-# Contact form verification output (screenshots, sample email log): local only
-/docs/screenshots/contact/
-/docs/screenshots/contact/email-log-contoh.txt
-
 # Local AI tool files: never part of the repository
 .claude/
 CLAUDE.md
+
+# Internal documents: server details, security audits, reports, admin screenshots.
+# Kept on the owner's machine only, never in the repository.
+/docs/
+/DEPLOY.md
+/GO_LIVE_CHECKLIST.md
+/SECURITY_AUDIT.md
+/SECURITY_CHECKLIST_DEPLOY.md
+*.docx

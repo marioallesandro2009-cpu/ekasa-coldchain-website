@@ -4,8 +4,6 @@ Website PT Ekasa Cold Chain: Laravel 13 dengan halaman publik Blade + Alpine.js 
 server, tanpa SSR) dan panel admin Filament 5 di `/admin`. Semua teks, tautan, dan gambar
 dirender server-side sehingga terbaca oleh mesin pencari dan crawler AI.
 
-Laporan lengkap tahap 1-2: [docs/laporan-tahap-1-2.md](docs/laporan-tahap-1-2.md).
-
 ## Kebutuhan
 
 - PHP 8.3+ (`pdo_sqlite`/`pdo_mysql`, `intl`, `mbstring`, `fileinfo`, `exif`, `zip`)
@@ -62,7 +60,7 @@ yang sama. Status tampil di halaman admin **Pengaturan Situs**.
 
 Palet resmi: #0F6B46 (primary), #38A169 (secondary), #2D3748 (neutral). Token ada di
 `resources/css/app.css` (`@theme`); komponen hanya memakai token semantik. Rincian, tabel
-kontras, dan pemetaan komponen: [docs/warna-brand.md](docs/warna-brand.md). Tujuh token
+kontras, dan pemetaan komponen ada di `docs/warna-brand.md` (lokal, tidak di git). Tujuh token
 bisa diubah di admin (**Pengaturan Situs › Warna**).
 
 Logo dan favicon dari klien (PNG) ada di `database/seeders/images/` (logo warna, logo putih
@@ -72,7 +70,7 @@ juga dibuat ulang setiap kali favicon PNG/WebP/JPEG atau ICO diunggah (favicon S
 dikonversi oleh GD; file .ico lama tetap dipakai). Membuat ulang secara manual:
 `php artisan site:favicon-ico`. Logo navbar 48 px (navbar 80 px), 44 px setelah scroll (68 px),
 40 px di mobile. File SVG logo masih diminta ke
-klien, lihat [docs/image-credits.md](docs/image-credits.md).
+klien; kredit foto dicatat di `docs/image-credits.md` (lokal, tidak di git).
 
 ## Pustaka Ikon
 
@@ -107,7 +105,7 @@ Upload gambar di admin ditolak jika sisi terpanjangnya lebih dari 4000 px.
 
 ## Deploy ke cPanel
 
-Lihat bagian 17 di [laporan tahap 1-2](docs/laporan-tahap-1-2.md). Ringkasnya:
+Panduan lengkap ada di `DEPLOY.md` (lokal, tidak di git: repo ini tidak memuat dokumen server). Ringkasnya:
 unggah proyek (termasuk `public/build`), arahkan document root ke `public/`, isi `.env`.
 Server tidak butuh Node. Cek dulu versi PHP dan ekstensi GD di Terminal cPanel:
 
